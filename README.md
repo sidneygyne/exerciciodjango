@@ -1,0 +1,2 @@
+# exerciciodjango
+Exercicio django
